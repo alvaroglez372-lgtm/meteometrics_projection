@@ -1,5 +1,9 @@
 # Meteometrics Projection
 
+## Dashboard público
+
+[**Abrir el dashboard interactivo en Streamlit**](https://meteometricsprojection-ejk5appfrby6nraseqgv9w.streamlit.app/)
+
 Proyecto de análisis de temperaturas máximas mensuales por ciudad. Obtiene datos históricos de la API de Meteometrics, los limpia y normaliza, calcula proyecciones lineales y permite explorar los resultados en un dashboard interactivo.
 
 ## Funcionalidades
