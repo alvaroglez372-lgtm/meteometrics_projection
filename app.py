@@ -122,6 +122,8 @@ try:
 
     df = pd.concat([df, estimates], ignore_index=True)
     df = df.sort_values(["city_name", "year", "month"]).reset_index(drop=True)
+    data_path = Path(__file__).with_name("meteometrics_data.csv")
+    df.to_csv(data_path, index=False, na_rep="")
     print(df)
 except requests.exceptions.RequestException as e:
     print(f'Error en la petición: {e}')
